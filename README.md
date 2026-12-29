@@ -49,5 +49,5 @@ I am interested in PhD opportunities in these areas.
 ## Background
 
 - **Education:** Computer Engineering, University of Tehran
-- **Industry:** Full-Stack Developer at Yaas Arghavani Industries (affiliated with Mellat Bank); Cloud Engineering Intern at Huawei
+- **Industry:** Full-Stack Developer at Yaas Arghavani Industries (affiliated with Mellat Bank); Cloud Engineer at Huawei
 - **Tools:** Docker, Git
