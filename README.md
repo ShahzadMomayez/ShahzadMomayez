@@ -39,8 +39,15 @@ I am interested in PhD opportunities in these areas.
 - [Peer-to-Peer Voice Calls](https://github.com/ShahzadMomayez/CN_CA_1): real-time voice calling in C++ and Qt, using WebRTC and Opus (team project).
 - [xv6 Operating System Labs](https://github.com/ShahzadMomayez/Operating-System-Lab-xv6-Modified): lab work and modifications to the xv6 teaching operating system.
 
+## Programming languages
+
+- **AI and data science:** Python (scikit-learn, PySpark, Jupyter)
+- **Systems and networks:** C, C++ (Qt)
+- **Software engineering:** Java, JavaScript (React)
+- **Hardware design:** Verilog
+
 ## Background
 
 - **Education:** Computer Engineering, University of Tehran
-- **Industry:** Full-Stack Developer at Yaas Arghavani Industries (affiliated with Mellat Bank); Cloud Engineer at Huawei
-- **Tools:** Python, scikit-learn, PySpark, C, C++, Java, JavaScript, React, Docker, Git
+- **Industry:** Full-Stack Developer at Yaas Arghavani Industries (affiliated with Mellat Bank); Cloud Engineering Intern at Huawei
+- **Tools:** Docker, Git
